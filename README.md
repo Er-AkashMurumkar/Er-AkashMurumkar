@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://akash-murumkar.netlify.app"><img src="https://img.shields.io/badge/Portfolio-akash--murumkar.netlify.app-C6F46E?style=for-the-badge&logo=netlify&logoColor=black" alt="Portfolio" /></a>
+  <a href="https://erakash.netlify.app"><img src="https://img.shields.io/badge/Portfolio-erakash.netlify.app-C6F46E?style=for-the-badge&logo=netlify&logoColor=black" alt="Portfolio" /></a>
 </p>
 
 <p align="center">
@@ -112,7 +112,7 @@ I care about the boring things that make software last: clean architecture, read
 | ☁️ **Cloud Architecture & DevOps** | Design, deploy and scale on Azure or AWS: containers, CI/CD pipelines, storage and cost-efficient infrastructure. |
 | 🏗️ **Architecture & Modernization** | System design reviews, microservices, performance tuning, caching, and migrating legacy apps to modern stacks. |
 
-👉 Have a project or role in mind? **[Get in touch through my portfolio](https://akash-murumkar.netlify.app)** — I reply within 24 hours.
+👉 Have a project or role in mind? **[Get in touch through my portfolio](https://erakash.netlify.app)** — I reply within 24 hours.
 
 ---
 
