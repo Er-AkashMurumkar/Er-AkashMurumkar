@@ -105,7 +105,7 @@ I care about the boring things that make software last: clean architecture, read
 
 ### 🤝 What I can build for you
 
-| | |
+| Service | What you get |
 | --- | --- |
 | 🌐 **Web Applications & APIs** | Custom business apps, SaaS products, admin panels and secure REST APIs with .NET / ASP.NET Core (or Java / Spring Boot), with React frontends. |
 | 🤖 **AI & LLM Integrations** | Add AI to your product with OpenAI, Claude or Gemini: chat assistants, content generation, document workflows and automation. |
@@ -118,19 +118,14 @@ I care about the boring things that make software last: clean architecture, read
 
 ### 📚 Published Work
 
-- **Artificial Intelligence (AI) based Nutrition Advisor using an App** — *2023 International Conference on Sustainable Computing and Smart Systems (ICSCSS)*, Jun 2023
+- **Artificial Intelligence (AI) based Nutrition Advisor using an App** — *2023 International Conference on Sustainable Computing and Smart Systems (ICSCSS)*, Jun 2023<br />
   An AI-driven app that recommends personalised nutrition and diet plans for healthier lifestyles.
-- **Review on AI Based Diet Advisor** — *International Journal of All Research Education & Scientific Methods (IJARESM)*, Jun 2023
+- **Review on AI Based Diet Advisor** — *International Journal of All Research Education & Scientific Methods (IJARESM)*, Jun 2023<br />
   A review of AI techniques used to build diet advisory systems and personalised food recommendations.
 
 ---
 
 ### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Er-AkashMurumkar&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Er-AkashMurumkar&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Er-AkashMurumkar&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
